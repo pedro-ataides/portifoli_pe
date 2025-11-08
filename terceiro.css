@@ -1,0 +1,123 @@
+.ter{
+background-color: var(--prii);
+width: 100%;
+height: 50vh;
+border-bottom: 2px solid var(--bar);
+display: flex;
+flex-direction:column ;
+align-items: center;
+justify-content: center;
+
+}
+
+.cont2{
+width: 85%;
+height: 50vh;
+
+display: flex;
+flex-direction: column;
+
+}
+
+
+
+
+
+.bba{width: 85%;
+height: 35vh;
+
+position: relative;
+left: 5%;
+display: grid;
+grid-template-columns: 50% 50%;
+grid-template-rows: repeat(2, 45%);
+align-items: center;
+justify-content: center;
+gap: 5%;
+}
+
+.hbi{width: 100%;
+height: 100%;
+border: 2px solid var(--li);
+transition: 0.5s;
+display: flex;
+align-items: center;
+justify-content: center;
+color: #4F3FE0;
+flex-direction: column;
+}
+
+
+
+.hbi:hover{
+background-color: var(--li);
+border: 1px solid #4F3FE0;
+box-shadow: rgb(0, 0, 0) 0px 8px 24px;
+color: #4F3FE0;
+}
+
+.linp
+{
+
+font-size: 20px;
+
+}
+
+
+
+
+
+.priq{
+
+fill: #4F3FE0;
+
+}
+
+.gbgg.h{fill: var(--li);}
+
+
+.moda{position: fixed;
+width: 300px;
+height: 300px;
+background-color: forestgreen;
+}
+
+
+dialog{position: fixed;
+top: 50%;
+left: 40%;
+transform: translate(-50%, -50%);
+width: 600px;
+height: 350px;
+background-color: var(--prii);
+color: var(--li);
+border: 2px solid var(--li);
+box-shadow: rgb(0, 0, 0) 0px 8px 24px;
+overflow: hidden;
+border-radius: 20px;
+}
+
+.modal::backdrop{
+    animation:borrar 1s forwards;
+animation-delay:0s ;}
+
+#Xd{
+font-size: 25px;
+
+}
+
+.mod{display: flex;
+}
+
+.conta{width: 100%;
+height: 260px;
+position: relative;
+left: 3%;
+bottom: 4%;
+}
+
+.text21{
+font-size: 23px;
+
+
+}

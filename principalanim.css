@@ -1,0 +1,48 @@
+@keyframes opi
+{
+0%{opacity: 0%;}
+100%{opacity: 100%;}
+
+}
+
+@keyframes iop
+{
+
+100%{right: 0%;}
+
+}
+
+@keyframes poi
+{
+
+100%{left: 0%;}
+
+}
+
+@keyframes borrar {
+from {backdrop-filter: blur(0px);}
+to{backdrop-filter: blur(10px); }
+
+}
+
+
+@keyframes digii{
+
+    0%{opacity: 90%; }
+    100%{opacity: 100%; }
+
+
+}
+
+@keyframes pol{
+0%{opacity: 0%;}
+100%{opacity: 100%;}
+
+}
+
+@keyframes carr{
+0%{opacity: 0%;}
+100%{opacity: 100%;}
+
+
+}
